@@ -1,0 +1,40 @@
+{
+  "meeting_id": "google_meet_live_1761671401",
+  "start_time": "2025-10-28T17:10:01.389821",
+  "end_time": "2025-10-28T17:28:28.285129",
+  "duration_minutes": 18.4,
+  "final_metrics": {
+    "inclusivity_score": 7.5,
+    "speaking_time_imbalance": 33.3,
+    "interruption_rate": 16.7,
+    "active_alerts": 0,
+    "unique_speakers": 4,
+    "total_turns": 6,
+    "meeting_duration": 18.448254966666664
+  },
+  "total_alerts": 0,
+  "alerts_by_type": {},
+  "speaker_statistics": {
+    "Sarah": {
+      "turns": 2,
+      "words": 22,
+      "interruptions": 0
+    },
+    "John": {
+      "turns": 1,
+      "words": 7,
+      "interruptions": 0
+    },
+    "Manager": {
+      "turns": 2,
+      "words": 14,
+      "interruptions": 0
+    },
+    "Mike": {
+      "turns": 1,
+      "words": 9,
+      "interruptions": 1
+    }
+  },
+  "total_transcript_chunks": 6
+}

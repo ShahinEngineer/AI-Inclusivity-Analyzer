@@ -1,0 +1,40 @@
+{
+  "meeting_id": "gm_live_1761674191",
+  "start_time": "2025-10-28T17:56:31.741829",
+  "end_time": "2025-10-28T17:56:58.823040",
+  "duration_minutes": 0.5,
+  "final_metrics": {
+    "inclusivity_score": 7.5,
+    "speaking_time_imbalance": 44.4,
+    "interruption_rate": 11.1,
+    "active_alerts": 0,
+    "unique_speakers": 4,
+    "total_turns": 9,
+    "meeting_duration": 0.45135333333333333
+  },
+  "total_alerts": 0,
+  "alerts_by_type": {},
+  "speaker_statistics": {
+    "Alice": {
+      "turns": 4,
+      "words": 33,
+      "interruptions": 0
+    },
+    "Bob": {
+      "turns": 2,
+      "words": 22,
+      "interruptions": 1
+    },
+    "Carol": {
+      "turns": 2,
+      "words": 16,
+      "interruptions": 0
+    },
+    "David": {
+      "turns": 1,
+      "words": 14,
+      "interruptions": 0
+    }
+  },
+  "total_transcript_chunks": 9
+}

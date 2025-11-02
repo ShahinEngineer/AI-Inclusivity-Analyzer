@@ -1,0 +1,17 @@
+{
+  "meeting_id": "google_meet_live_1761674144",
+  "start_time": "2025-10-28T17:55:44.105660",
+  "end_time": "2025-10-28T17:55:51.282291",
+  "duration_minutes": 0.1,
+  "final_metrics": {
+    "inclusivity_score": 5.0,
+    "speaking_time_imbalance": 0.0,
+    "interruption_rate": 0.0,
+    "active_alerts": 0,
+    "unique_speakers": 0
+  },
+  "total_alerts": 0,
+  "alerts_by_type": {},
+  "speaker_statistics": {},
+  "total_transcript_chunks": 0
+}

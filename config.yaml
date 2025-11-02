@@ -1,0 +1,32 @@
+app:
+  name: "Inclusivity Analyzer API"
+  version: "2.0.0"
+  debug: false
+  host: "::"
+  port: 8000
+
+llm:
+  provider: "deepseek"
+  model: "deepseek-chat"
+  max_tokens: 1000
+  temperature: 0.1
+  base_url: "https://api.deepseek.com/v1"
+
+analysis:
+  min_meeting_length: 5
+  max_analysis_workers: 4
+  alert_threshold: 0.7
+
+storage:
+  data_dir: "./data"
+  max_file_size: 10485760
+
+api:
+  rate_limit: "100/minute"
+  cors_origins: 
+    - "http://localhost:3000"
+    - "https://your-frontend-domain.com"
+
+security:
+  secret_key: "your-secret-key-change-in-production"
+  algorithm: "HS256"

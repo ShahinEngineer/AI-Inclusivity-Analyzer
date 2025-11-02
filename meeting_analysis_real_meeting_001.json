@@ -1,0 +1,14 @@
+{
+  "analysis_id": "243d7ffd-7e24-4c61-bb80-a67fb92bee05",
+  "meeting_id": "real_meeting_001",
+  "inclusivity_score": 7.0,
+  "summary": "```json\n{\n    \"summary\": \"The meeting demonstrated mixed inclusivity dynamics with clear participation imbalances. While there was some supportive intervention to protect speaking turns, interruptions and speaking time were unevenly distributed among participants.\",\n    \"key_insights\": [\n        \"Speaking time was dominated by Sarah and the Manager, with Sarah taking multiple turns to present updates and the Manager controlling the flow\",\n        \"Two interruptions occurred (Mike interrupting Sa...",
+  "key_insights": [
+    "Review transcript manually for detailed insights"
+  ],
+  "detailed_findings": {},
+  "recommendations": [
+    "Consider implementing structured turn-taking"
+  ],
+  "analyzed_at": "2025-10-28T16:30:20.415520"
+}

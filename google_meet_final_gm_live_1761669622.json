@@ -1,0 +1,17 @@
+{
+  "meeting_id": "gm_live_1761669622",
+  "start_time": "2025-10-28T16:40:22.499077",
+  "end_time": "2025-10-28T16:49:36.943300",
+  "duration_minutes": 9.2,
+  "final_metrics": {
+    "inclusivity_score": 5.0,
+    "speaking_time_imbalance": 0.0,
+    "interruption_rate": 0.0,
+    "active_alerts": 0,
+    "unique_speakers": 0
+  },
+  "total_alerts": 0,
+  "alerts_by_type": {},
+  "speaker_statistics": {},
+  "total_transcript_chunks": 0
+}
